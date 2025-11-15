@@ -1,13 +1,14 @@
-package com.example.myapplication
+package com.example.myapplication.ui.main.adapter
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
+import com.example.myapplication.data.Serial
 import com.example.myapplication.databinding.ItemFilmBinding
 
 class SerialAdapter(
-    private val serialList: ArrayList<Serial>,val onlclick:(Serial) -> Unit
+    private val serialList: ArrayList<Serial>, val onlclick:(Serial) -> Unit
 ) : RecyclerView.Adapter<SerialAdapter.SerialViewHolder>() {
 
    inner class SerialViewHolder(private val binding: ItemFilmBinding) : RecyclerView.ViewHolder(binding.root) {
