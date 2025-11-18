@@ -4,6 +4,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
+import com.example.myapplication.R
 import com.example.myapplication.data.OnBoardModel
 import com.example.myapplication.databinding.ItemOnBoardBinding
 
@@ -25,19 +26,17 @@ class OnBoardAdapter(private val onBoardList: List<OnBoardModel>, val onStart: (
         holder.binding.apply {
             tvTitle.text = onBoardModel.title
             tvPodrobnee.text = onBoardModel.podrobnee
+            lottie1.setAnimation(onBoardModel.image)
         }
 
         if (position == onBoardList.size - 1) {
-            // Last page: Show Start, hide Skip
             holder.binding.btnStart.visibility = View.VISIBLE
             holder.binding.tvSkip.visibility = View.INVISIBLE
         } else {
-            // Any other page: Hide Start, show Skip
             holder.binding.btnStart.visibility = View.INVISIBLE
             holder.binding.tvSkip.visibility = View.VISIBLE
         }
 
-        // Set listeners
         holder.binding.tvSkip.setOnClickListener {
             skip(position)
         }

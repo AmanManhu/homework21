@@ -30,6 +30,8 @@
         tools:layout="@layout/fragment_on_board" >
         <action
             android:id="@+id/action_onBoardFragment_to_blankFragment"
+            app:popUpTo="@id/blankFragment"
+            app:popUpToInclusive="true"
             app:destination="@id/blankFragment" />
     </fragment>
 </navigation>

@@ -59,4 +59,6 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
         //lottie
     implementation("com.airbnb.android:lottie:6.7.1")
+//indecator viewpager
+    implementation(libs.dotsindicator)
 }
