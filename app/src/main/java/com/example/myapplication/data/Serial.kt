@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.example.myapplication.data
 
 import java.io.Serializable
 
@@ -8,4 +8,4 @@ data class Serial(
     val episode: String,
     val date: String
 
-):Serializable
+): Serializable

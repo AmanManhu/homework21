@@ -50,10 +50,15 @@ dependencies {
     kapt(libs.glide.compiler)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
-//nav
+//nav host
     implementation(libs.androidx.navigation.fragment)
     implementation(libs.androidx.navigation.ui)
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+        //lottie
+    implementation("com.airbnb.android:lottie:6.7.1")
+//indecator viewpager
+    implementation(libs.dotsindicator)
 }
